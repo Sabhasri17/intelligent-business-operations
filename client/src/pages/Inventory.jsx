@@ -29,7 +29,7 @@ function Inventory() {
     try {
       setLoading(true);
       const response = await axios.get(
-        'http://localhost:5000/api/products',
+        'https://intelligent-business-operations-api.onrender.com/api/products',
         {
           headers: { Authorization: `Bearer ${token}` }
         }
@@ -60,7 +60,7 @@ function Inventory() {
       const product = selectedProduct;
 
       await axios.put(
-        `http://localhost:5000/api/products/${product._id}`,
+        `https://intelligent-business-operations-api.onrender.com/api/products/${product._id}`,
         {
           name: product.name,
           sku: product.sku,

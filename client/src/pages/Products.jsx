@@ -38,7 +38,7 @@ function Products() {
       setError('');
 
       const response = await axios.get(
-        'http://localhost:5000/api/products',
+        'https://intelligent-business-operations-api.onrender.com/api/products',
         { headers: getHeaders() }
       );
 
@@ -100,7 +100,7 @@ function Products() {
 
       if (editingId) {
         const response = await axios.put(
-          `http://localhost:5000/api/products/${editingId}`,
+          `https://intelligent-business-operations-api.onrender.com/api/products/${editingId}`,
           payload,
           { headers: getHeaders() }
         );
@@ -108,7 +108,7 @@ function Products() {
         setSuccess(response.data.message || 'Product updated successfully!');
       } else {
         const response = await axios.post(
-          'http://localhost:5000/api/products',
+          'https://intelligent-business-operations-api.onrender.com/api/products',
           payload,
           { headers: getHeaders() }
         );
@@ -140,7 +140,7 @@ function Products() {
       setSuccess('');
 
       const response = await axios.delete(
-        `http://localhost:5000/api/products/${id}`,
+        `https://intelligent-business-operations-api.onrender.com/api/products/${id}`,
         { headers: getHeaders() }
       );
 

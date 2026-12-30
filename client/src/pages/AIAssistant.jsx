@@ -37,9 +37,9 @@ function AIAssistant() {
         };
 
         const [salesRes, productsRes, expensesRes] = await Promise.all([
-          axios.get('http://localhost:5000/api/sales', config),
-          axios.get('http://localhost:5000/api/products', config),
-          axios.get('http://localhost:5000/api/expenses', config)
+          axios.get('https://intelligent-business-operations-api.onrender.com/api/sales', config),
+          axios.get('https://intelligent-business-operations-api.onrender.com/api/products', config),
+          axios.get('https://intelligent-business-operations-api.onrender.com/api/expenses', config)
         ]);
 
         const getList = (data, key) => {

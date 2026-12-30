@@ -36,8 +36,8 @@ function Sales() {
       setLoading(true);
 
       const [productResponse, salesResponse] = await Promise.all([
-        axios.get('http://localhost:5000/api/products', { headers }),
-        axios.get('http://localhost:5000/api/sales', { headers })
+        axios.get('https://intelligent-business-operations-api.onrender.com/api/products', { headers }),
+        axios.get('https://intelligent-business-operations-api.onrender.com/api/sales', { headers })
       ]);
 
       setProducts(productResponse.data);
@@ -90,7 +90,7 @@ function Sales() {
       setError('');
 
       const response = await axios.post(
-        'http://localhost:5000/api/sales',
+        'https://intelligent-business-operations-api.onrender.com/api/sales',
         {
           productId,
           quantity: Number(quantity)

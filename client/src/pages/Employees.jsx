@@ -47,7 +47,7 @@ function Employees() {
       setLoading(true);
 
       const response = await axios.get(
-        'http://localhost:5000/api/employees',
+        'https://intelligent-business-operations-api.onrender.com/api/employees',
         { headers }
       );
 
@@ -109,14 +109,14 @@ function Employees() {
 
       if (editingId) {
         await axios.put(
-          `http://localhost:5000/api/employees/${editingId}`,
+          `https://intelligent-business-operations-api.onrender.com/api/employees/${editingId}`,
           form,
           { headers }
         );
         setMessage('Employee updated successfully!');
       } else {
         await axios.post(
-          'http://localhost:5000/api/employees',
+          'https://intelligent-business-operations-api.onrender.com/api/employees',
           form,
           { headers }
         );
@@ -141,7 +141,7 @@ function Employees() {
 
     try {
       await axios.delete(
-        `http://localhost:5000/api/employees/${id}`,
+        `https://intelligent-business-operations-api.onrender.com/api/employees/${id}`,
         { headers }
       );
 

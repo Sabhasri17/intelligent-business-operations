@@ -42,9 +42,9 @@ function Analytics() {
       setLoading(true);
 
       const [salesRes, expensesRes, productsRes] = await Promise.all([
-        axios.get('http://localhost:5000/api/sales', { headers }),
-        axios.get('http://localhost:5000/api/expenses', { headers }),
-        axios.get('http://localhost:5000/api/products', { headers })
+        axios.get('https://intelligent-business-operations-api.onrender.com/api/sales', { headers }),
+        axios.get('https://intelligent-business-operations-api.onrender.com/api/expenses', { headers }),
+        axios.get('https://intelligent-business-operations-api.onrender.com/api/products', { headers })
       ]);
 
       setSales(salesRes.data);

@@ -6,7 +6,7 @@ import {
   Wallet, IndianRupee, Receipt, X
 } from 'lucide-react';
 
-const API = 'http://localhost:5000/api/expenses';
+const API = 'https://intelligent-business-operations-api.onrender.com/api/expenses';
 
 function Expenses() {
   const [expenses, setExpenses] = useState([]);

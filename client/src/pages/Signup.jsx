@@ -28,7 +28,7 @@ function Signup() {
 
     try {
       const response = await axios.post(
-        'http://localhost:5000/api/auth/signup',
+        'https://intelligent-business-operations-api.onrender.com/api/auth/signup',
         { name, email, password }
       );
 
