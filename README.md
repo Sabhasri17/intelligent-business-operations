@@ -118,4 +118,4 @@ The AI Assistant currently uses JavaScript-based keyword matching and predefined
 The main objective of this project is to provide a centralized business management solution that helps retail businesses organize operations, monitor performance, and make informed decisions.
 
 ## Author
-
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge&logo=vercel)](https://client-drab-five-10.vercel.app/)
